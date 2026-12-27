@@ -1,0 +1,39 @@
+{
+  "name": "stl-to-laser-layers",
+  "version": "1.0.0",
+  "description": "Slice an STL, OBJ or GLB model into numbered flat layers for a laser cutter: one SVG per sheet, at true size.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "stl-to-laser-layers": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/layers.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "clipper-lib": "^6.4.2"
+  },
+  "homepage": "https://almighty.you/image-to-stl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/stl-to-laser-layers.git"
+  },
+  "keywords": [
+    "laser-cutting",
+    "stl",
+    "slicer",
+    "stacked-layers",
+    "svg",
+    "papercraft",
+    "cardboard",
+    "plywood",
+    "cricut",
+    "xtool",
+    "glowforge",
+    "slicer-for-fusion-360"
+  ]
+}
