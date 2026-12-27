@@ -67,6 +67,11 @@ const files = layOut(stack.layers, sheet).sheets.map((placed) => sheetSvg(placed
 
 It runs in a web page too. `npm test` checks that the layers hold the same volume as the model, that no two parts overlap on a sheet, that every part is on a sheet once, and that hollow layers keep enough width to be glued.
 
+## Related
+
+- [papercraft-unfolder-ts](https://github.com/founden-bot/papercraft-unfolder-ts): a model into paper sheets to cut, fold and glue.
+- [mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern): a model into a sewing pattern for a stuffed toy.
+
 ## Licence
 
 The program is MIT. The example model is in the public domain (CC0).
