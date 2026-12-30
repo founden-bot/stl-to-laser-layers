@@ -1,5 +1,8 @@
 # STL to laser layers
 
+**English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
+
+
 Slices a 3D model (STL, OBJ or GLB) into **flat, numbered layers for a laser cutter**. You cut the layers from plywood, cardboard, acrylic, foam or felt, stack them in order, and glue. One SVG per sheet, at true size. Free and open source (MIT), on Windows, Mac and Linux.
 
 It does the "stacked slices" of Autodesk's Slicer for Fusion 360 and 123D Make, which are no longer maintained.
