@@ -75,3 +75,7 @@ It runs in a web page too. `npm test` checks that the layers hold the same volum
 ## Licence
 
 The program is MIT. The example model is in the public domain (CC0).
+
+## Almighty 3D REST API & OpenAPI 3.1
+
+Generate rigged 3D characters (`VRM`, `FBX`, `PMX`, `GLB`), PBR 3D models (`GLB`, `USDZ`, `STL`), auto-rigging, PBR retexturing, or run free synchronous 3D format conversion programmatically via Almighty's unified REST API: [API Reference](https://almighty.you/docs/api) | [API Key Console](https://almighty.you/app/api) | [OpenAPI 3.1](https://almighty.you/openapi.json).
